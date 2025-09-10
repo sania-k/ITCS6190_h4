@@ -76,7 +76,7 @@ Run your MapReduce job using the following command:
 ```bash
 hadoop jar /opt/hadoop-3.2.1/share/hadoop/mapreduce/WordCountUsingHadoop-0.0.1-SNAPSHOT.jar com.example.controller.Controller /input/data/input.txt /output1
 ```
-Here I got an error saying output already exists so I changed it to output1 instead as destination folder
+Here I got an error saying output already exists so I changed it to output1 instead as destination folder. If you change the name of the output, be sure to replace it in the rest of the commands as well to avoid errors.
 
 ### 9. **View the Output**
 
@@ -102,6 +102,8 @@ To copy the output from HDFS to your local machine:
     ```bash
     docker cp resourcemanager:/opt/hadoop-3.2.1/share/hadoop/mapreduce/output1/ shared-folder/output/
     ```
+
+    The output will be saved as `part-r-00000`
 3. Commit and push to your repo so that we can able to see your output
 
 
